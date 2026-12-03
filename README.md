@@ -8,17 +8,27 @@
 
 ## O template
 
-> Não altere o arquivo build.gradle
-
 > O código java estará (ou você terá que colocar) no diretório **/src/main/java/**
-
-> Os testes estarão (ou você terá que incluir) no diretório **/src/test/java/**
 
 > Não mude nenhuma assinatura de método, nome de classe ou localização dos arquivos. Mas você pode/deve criar outros métodos e classes, desde que passem nos testes.
 
-> Compilando: `gradle compileJava` na raiz do projeto.
+### Compilando
 
-> Executando os testes públicos: `gradle test` na raiz do projeto.
+Execute o comando abaixo a partir da raiz do repositório:
+
+```bash
+javac src/main/java/*.java
+```
+
+### Executando os testes públicos
+
+Depois de compilar, execute:
+
+```bash
+java -ea -cp src/main/java AssertsPVCheck
+```
+
+> A opção `-ea` habilita os `asserts` usados nos testes.
 
 ## A Prova
 
@@ -44,7 +54,7 @@ Veja os testes para ter clareza da definição. Pode considerar que não há ele
 
 > Passo 0. Modifique o arquivo README. Coloque seu nome, email @ccc e matrícula nos lugares indicados. Se você não fizer isso, não considero que sua prova foi assinada e, portanto, não vou corrigir. Não mude a formatação da linha. Apenas inclua seus dados.
 
-> Passo 1. Certifique-se **NO TERMINAL** de que sua solução compila e passa nos testes. Isso deve ser feito com os comandos do gradle (compileJava e test).
+> Passo 1. Certifique-se **NO TERMINAL** de que sua solução compila e passa nos testes. Isso deve ser feito com os comandos `javac` e `java -ea` descritos acima.
 
 > Passo 2. Submeta sua solução para o repositório
 

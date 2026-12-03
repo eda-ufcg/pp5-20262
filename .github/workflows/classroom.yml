@@ -18,8 +18,8 @@ jobs:
       uses: classroom-resources/autograding-command-grader@v1
       with:
         test-name: teste-publico
-        setup-command: ''
-        command: gradle test
+        setup-command: javac src/main/java/*.java
+        command: java -ea -cp src/main/java AssertsPVCheck
         timeout: 10
     - name: Autograding Reporter
       uses: classroom-resources/autograding-grading-reporter@v1
