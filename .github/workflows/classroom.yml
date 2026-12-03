@@ -19,7 +19,7 @@ jobs:
       with:
         test-name: teste-publico
         setup-command: javac src/main/java/*.java
-        command: java -ea -cp src/main/java AssertsPVCheck
+        command: java -ea -cp src/main/java AssertsPVCheck && java -ea -cp src/main/java AssertsFixTree
         timeout: 10
     - name: Autograding Reporter
       uses: classroom-resources/autograding-grading-reporter@v1

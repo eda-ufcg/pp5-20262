@@ -26,6 +26,7 @@ Depois de compilar, execute:
 
 ```bash
 java -ea -cp src/main/java AssertsPVCheck
+java -ea -cp src/main/java AssertsFixTree
 ```
 
 > A opção `-ea` habilita os `asserts` usados nos testes.
@@ -37,8 +38,6 @@ java -ea -cp src/main/java AssertsPVCheck
 Implemente o método `fixTree(Node node)`, na classe `BST`, que recebe a referência para a raiz de uma árvore que está desbalanceada e conserta o problema, aplicando a rotação necessária.
 
 Você pode assumir que a árvore está desbalanceada e tem apenas 3 elementos. Basta identificar o caso e aplicar a rotação ou rotações necessárias.
-
-**Importante: não há testes disponíveis para esta questão.**
 
 ### PV check (5.0)
 
