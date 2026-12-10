@@ -51,15 +51,28 @@ Veja os testes para ter clareza da definição. Pode considerar que não há ele
 
 ## Entregando a prova
 
-> Passo 0. Modifique o arquivo README. Coloque seu nome, email @ccc e matrícula nos lugares indicados. Se você não fizer isso, não considero que sua prova foi assinada e, portanto, não vou corrigir. Não mude a formatação da linha. Apenas inclua seus dados.
+> ⚠️ **Importante:** Todos os comandos abaixo devem ser executados no **diretório pai** do projeto, ou seja, no diretório que **contém** o diretótio `pp5-20262/`. 
 
-> Passo 1. Certifique-se **NO TERMINAL** de que sua solução compila e passa nos testes. Isso deve ser feito com os comandos `javac` e `java -ea` descritos acima.
+---
 
-> Passo 2. Submeta sua solução para o repositório
+### Passo 1: Gerar o arquivo compactado da sua solução
 
-  * `git pull`
-  * `git commit -m "entregando a prova"`
-  * `git push origin main`
+Execute o comando abaixo **no diretório pai** do projeto (o diretório que contém `pp5-20262/`):
+
+```bash
+tar zcvf nome-sobrenome-matricula.tar.gz pp5-20262/
+```
+---
+
+### Passo 2: Submeter sua solução
+
+Execute o comando abaixo **no mesmo diretório do Passo 1**:
+
+```bash
+bash pp5-20262/submit-answer.sh pp5 nome-sobrenome-matricula.tar.gz
+```
+
+Importante: a senha é `leda`
 
 ## Importante
 
